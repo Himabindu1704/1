@@ -1,0 +1,63 @@
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 32px 0;
+  flex-wrap: wrap;
+}
+.tb-search {
+  position: relative;
+  flex: 1;
+  min-width: 180px;
+  max-width: 320px;
+}
+.tb-search svg {
+  position: absolute;
+  left: 11px; top: 50%;
+  transform: translateY(-50%);
+  width: 15px; height: 15px;
+  color: var(--muted);
+  pointer-events: none;
+}
+.tb-input {
+  width: 100%;
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  font-size: 0.875rem;
+  padding: 8px 32px 8px 34px;
+  outline: none;
+  transition: border-color 0.16s;
+}
+.tb-input::placeholder { color: var(--muted); }
+.tb-input:focus { border-color: var(--border2); }
+.tb-clear {
+  position: absolute;
+  right: 10px; top: 50%;
+  transform: translateY(-50%);
+  color: var(--muted);
+  font-size: 0.75rem;
+  padding: 2px 5px;
+  border-radius: 4px;
+  transition: color 0.15s;
+}
+.tb-clear:hover { color: var(--text); }
+
+.tb-filters { display: flex; gap: 6px; flex-wrap: wrap; }
+.tb-filter {
+  padding: 7px 14px;
+  border-radius: 7px;
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  color: var(--muted2);
+  font-size: 0.8rem;
+  font-weight: 500;
+  transition: all 0.14s;
+}
+.tb-filter:hover { border-color: var(--border2); color: var(--text); }
+.tb-filter.active {
+  background: rgba(127,255,110,0.08);
+  border-color: rgba(127,255,110,0.28);
+  color: var(--accent);
+}
